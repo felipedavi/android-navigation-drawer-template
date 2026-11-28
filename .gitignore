@@ -50,3 +50,7 @@ firebase-debug.log
 
 # Android Profiling
 *.hprof
+
+# AI Agents and Skills
+.agents/skills/
+.claude/skills/
